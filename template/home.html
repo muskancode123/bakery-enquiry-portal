@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artisan Bakery -Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-semibold text-gray-800">
+  <header class="flex flex-wrap items-center justify-between px-6 py-6 bg-white shadow font-serif">
+    <div class="text-2xl font-bold hover:text-orange-500"> ㅤ♡ Artisan Bakery</div>
+    <nav class="space-x-4 text-base hidden md:flex">
+      <a href="home.html" class="hover:text-orange-500 hover:font-semibold">Home</a>
+      <a href="shop.html" class="hover:text-orange-500 hover:font-semibold">Shop</a>
+      <a href="about.html" class="hover:text-orange-500 hover:font-semibold">About</a>
+      <a href="menu.html" class="hover:text-orange-500 hover:font-semibold">Menu</a>
+      <a href="blog.html" class="hover:text-orange-500 hover:font-semibold">Blog</a>
+      <a href="contact.html" class="hover:text-orange-500 hover:font-semibold">Contact</a>
+    </nav>
+    <nav class="space-x-4 text-xl">
+      <a href="#" class="hover:text-orange-500">🔍 
+        
+    <div id="search" class=" hidden flex-1 max-w-md">
+                        <input type="text" placeholder="Search products..."
+                            class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+                            value="">
+                    </div>
+      </a>
+      <a href="#" class="hover:text-orange-500">🛒</a>
+    </nav>
+
+  </header>
+
+  <section class="relative h-[80vh] font-serif">
+   <!-- <div class="absolute inset-0 bg-black bg-opacity-60 flex flex-col justify-center items-center text-white text-center px-4"
+         style="background-image: url('https://theobroma.in/cdn/shop/files/EgglessDutchTrufflePastry.jpg?v=1711099798'); background-size: auto,contain; background-position: center; opacity: 0.9;">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Morning Pastries</h1>
+      <p class="text-lg md:text-xl mb-6">Start your day with our pastries</p>
+      <a href="shop.html" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-full font-semibold">Order Now</a href="shop.html">
+    </div>-->
+     <!-- <div class="absolute inset-0 bg-black  flex flex-col justify-center items-center text-center text-white px-4" style="background-image: url('https://images.stockcake.com/public/a/f/c/afcd5ea0-5983-46c0-9ed2-492ba5eb1cbd_large/fresh-morning-bread-stockcake.jpg');
+         background-repeat: no-repeat; background-size: cover; opacity: 0.9;">
+      <h1 class="text-5xl font-bold mb-4">Fresh Baked Bread</h1>
+      <p class="text-xl mb-6">Traditional sourdough and artisan bread</p>
+      <a href="shop.html" onclick="  " class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-full font-semibold">Order Now</a href="shop.html">
+    </div> -->
+   <div class="absolute inset-0 bg-black  flex flex-col justify-center items-center text-center text-white px-4"style="background-image: url('https://cdn.pixabay.com/photo/2016/02/29/00/19/cake-1227842_1280.jpg');
+         background-repeat: no-repeat; background-size:cover; opacity:0.9 ;">
+      <h1 class="text-5xl font-bold mb-4">Hand Crafted with Love</h1>
+      <p class="text-xl mb-6">Artisan cakes made fresh daily</p>
+      <a href="shop.html" onclick="  " class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-full font-semibold">Order Now</a href="shop.html">
+    </div>
+  </section>
+
+  <section class="py-10 px-20 text-center font-serif">
+    <h2 class="text-3xl font-bold mb-2">Featured Products</h2>
+    <p class="text-gray-600 mb-8">Discover our most popular items, handcrafted with premium ingredients and traditional techniques.</p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 ">
+      <div class="bg-white rounded shadow hover:scale-105 transition-transform duration-300">
+        <img src="https://bluebowlrecipes.com/wp-content/uploads/2023/08/chocolate-truffle-cake-8844.jpg" class="w-full h-64 object-cover rounded"  />
+        <h3 class="font-semibold mt-3">Classic Chocolate Cake</h3>
+        <p class="text-sm text-gray-600">Rich, moist chocolate cake with ganache</p>
+        <p class="text-lg font-bold mt-2">$45.99</p>
+        <a href="menu.html" class="text-orange-500 font-semibold">View Details</a><br>
+      </div>
+      <div class="bg-white rounded shadow hover:scale-105 transition-transform duration-300">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDEq1Ols4Ip-Pjh1s9BiSBZB7qZkxvu1vCnQ&s" class="w-full h-64 object-cover rounded " />
+        <h3 class="font-semibold mt-3">Artisan Sourdough Bread</h3>
+        <p class="text-sm text-gray-600">Traditional sourdough with a perfect crust and tangy flavor</p>
+        <p class="text-lg font-bold mt-2">$8.99</p>
+        <a href="menu.html" class="text-orange-500 font-semibold">View Details</a><br>
+      </div>
+      <div class="bg-white rounded shadow hover:scale-105 transition-transform duration-300">
+        <img src="https://www.simplejoy.com/wp-content/uploads/2021/04/Croissant-French-Toast-5.jpg" class="w-full h-64 object-cover rounded " />
+        <h3 class="font-semibold mt-3">French Croissants</h3>
+        <p class="text-sm text-gray-600">Buttery, flaky croissants baked fresh every morning</p>
+        <p class="text-lg font-bold mt-2">$3.5</p>
+        <a href="menu.html" class="text-orange-500 font-semibold">View Details</a><br>
+      </div>
+      <div class="bg-white rounded shadow hover:scale-105 transition-transform duration-300">
+        <img src="https://i.pinimg.com/736x/53/ff/29/53ff29dff1121484b49c0aa1765a79d4.jpg" class="w-full h-64 object-cover rounded" />
+        <h3 class="font-semibold mt-3">Wedding Cake Deluxe</h3>
+        <p class="text-sm text-gray-600">Three-tier elegant wedding cake with custom decorations</p>
+        <p class="text-lg font-bold mt-2">$299.99</p>
+        <a href="menu.html" class="text-orange-500 font-semibold">View Details</a><br>
+      </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <a href="menu.html" class="mt-8 bg-orange-500 text-white px-6 py-2 rounded-full">View All Products</a>
+  </section>
+
+  <section class="py-16 px-6 bg-white flex flex-col md:flex-row items-center gap-8 font-serif">
+    <div class="md:w-1/2">
+      <h2 class="text-4xl font-bold mb-4 font-serif">Our Story</h2>
+      <p class="text-gray-600 mb-4 text-lg font-serif">Since 2010, Artisan Bakery has been crafting exceptional baked goods using traditional techniques and the finest ingredients. What started as a small family bakery has grown into a beloved neighborhood institution.</p>
+      <p class="text-gray-600 mb-7 text-lg font-serif"> Every morning, our skilled bakers begin the careful process of mixing, kneading, and shaping each loaf of bread, every pastry, and all our signature cakes with time, patience, and love.</p>
+      
+      <ul class="text-gray-600 mb-7 text-lg font-serif">
+        <li class="hover:text-orange-500"><h3>Social Impact:</h3>The bakery aims to empower the local community by providing training and promoting the use of local, organic resources.</li><br>
+        <li class="hover:text-orange-500"><h3>Training Center:</h3>It offers young villagers the opportunity to learn baking skills, potentially leading to future employment or entrepreneurial ventures.</li><br>
+        <li class="hover:text-orange-500"><h3>Research:</h3>Artisan bakery also focuses on researching and developing recipes using local grains, contributing to sustainable agriculture and food production.</li><br>
+       </ul> <br>
+      <a href="about.html" class="bg-orange-500 text-white px-4 py-2 rounded">Learn More About Us</a>
+    </div>
+    <div class="md:w-1/2">
+      <img src="https://media.istockphoto.com/id/1391110742/photo/female-baker-pouring-chocolate-sauce-on-cake.jpg?s=612x612&w=0&k=20&c=nV2O5M1XTqO2FIOVbYHHKYQ2TGPPlwYOdzvRTvTj3_s=" class="rounded-lg shadow-lg w-full hover:scale-105 transition-transform duration-300 " />
+    </div>
+  </section>
+   <section class="font-serif">
+        <div class="mt-12 bg-white text-gray-500 rounded-lg p-8 text-center mb-6 ">
+         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div>
+              <p class="text-2xl text-orange-500"> ㅤ♡ㅤ </p><br>
+              <h3 class="text-gray-800 text-xl">Made with Love</h3><br>
+              <p class="text-gray-500">Every item is crafted with care and attention to<br>detail, using traditional techniques passed down<br>through generations.</p>
+            </div>
+             <div>
+              <p class="text-2xl text-orange-500"> ㅤ🕒ㅤ </p><br>
+              <h3 class="text-gray-800 text-xl">Premiumm Quality</h3><br>
+              <p class="text-gray-500">We source only the finest ingredients, ensuring<br>every bite meets our high standards of excellence.</p>
+            </div>
+             <div>
+              <p class="text-2xl text-orange-500"> ㅤ🎖ㅤ </p><br>
+              <h3 class="text-gray-800 text-xl">Fresh Daily</h3><br>
+              <p class="text-gray-500">Our bakers start before dawn to ensure everything<br> is baked fresh daily, from bread to pastries.</p>
+            </div>
+          </div>
+        </div>
+     </section>
+  
+  <footer class="bg-gray-900 text-gray-200 px-6 py-10 text-sm font-serif">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+    
+    <div>
+      <h2 class="text-white font-bold text-lg mb-4 text-xl hover:text-orange-500"><a href ="home.html">𓐐𓎩 Artisan Bakery</a></h2>
+      <p class="mb-5 font-semibol">
+        Crafting delicious, artisan-quality<br>baked goods with love and tradition<br> since 2010.
+      </p>
+      <div class="flex space-x-4 font-semibol">
+        <a href="#" class="hover:text-white">Facebook</a>
+        <a href="#" class="hover:text-white">Instagram</a>
+        <a href="#" class="hover:text-white">Twitter</a>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="text-white font-semibold mb-4 text-xl">Quick Links</h3>
+       <ul class="space-y-1">
+        <li><a href="home.html" class="hover:text-orange-500">Home</a></li>
+        <li><a href="shop.html" class="hover:text-orange-500">Shop</a></li>
+        <li><a href="menu.html" class="hover:text-orange-500">Menu</a></li>
+        <li><a href="about.html" class="hover:text-orange-500">About Us</a></li>
+        <li><a href="blog.html" class="hover:text-orange-500">Blog</a></li>
+        <li><a href="contact.html" class="hover:text-orange-500">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="text-white font-semibold mb-4 text-xl">Contact Info</h3>
+      <ul class="space-y-1">
+        <li class="hover:text-orange-500">📍 123 Baker Street, Artisan<br>   District, CA 90210</li>
+        <li class="hover:text-orange-500">📞 (555) 123-4567</li>
+        <li class="hover:text-orange-500">🖂 hello@artisanbakery.com</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-white font-semibold mb-4 text-xl">Store Hours</h3>
+      <ul class="space-y-1">
+        <li>⏲ Mon - Fri: 6:00 AM - 8:00 PM</li>
+        <li>   Sat: 7:00 AM - 9:00 PM</li>
+        <li>   Sun: 8:00 AM - 6:00 PM</li>
+      </ul>
+    </div>
+
+  </div>
+  <div class="mt-10 border-t border-gray-700 pt-4 text-center text-gray-400">
+    © 2025 Artisan Bakery. All rights reserved.
+  </div>
+</footer>
+    </body>
+</html>

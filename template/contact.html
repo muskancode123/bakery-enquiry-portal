@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisan Bakery - Contact</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-semibold text-gray-800">
+
+  <!-- Header -->
+   <header class="flex flex-wrap items-center justify-between px-6 py-6 bg-white shadow font-serif">
+    <div class="text-2xl font-bold hover:text-orange-500"> ㅤ♡ Artisan Bakery</div>
+    <nav class="space-x-4 text-base hidden md:flex">
+      <a href="home.html" class="hover:text-orange-500 hover:font-semibold">Home</a>
+      <a href="shop.html" class="hover:text-orange-500 hover:font-semibold">Shop</a>
+      <a href="about.html" class="hover:text-orange-500 hover:font-semibold">About</a>
+      <a href="menu.html" class="hover:text-orange-500 hover:font-semibold">Menu</a>
+      <a href="blog.html" class="hover:text-orange-500 hover:font-semibold">Blog</a>
+      <a href="contact.html" class="hover:text-orange-500 hover:font-semibold">Contact</a>
+    </nav>
+    <nav class="space-x-4 text-xl">
+      <a href="#" class="hover:text-orange-500">🔍</a>
+      <a href="#" class="hover:text-orange-500">🛒</a>
+    </nav>
+  </header>
+
+
+  <!-- Main Section -->
+  <main class="flex-grow font-serif">
+    <div class="min-h-screen bg-gray-50">
+
+      <!-- Top Message -->
+      <div class="bg-white border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="text-center">
+            <h1 class="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-6">Get In Touch</h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+              We'd love to hear from you! Whether you have questions about our products, want to place a custom order,
+              or just want to say hello, we're here to help.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+          <!-- Form -->
+          <div id="add_details" class="bg-white p-8 rounded-lg shadow-md">
+            <h2 class="text-2xl font-serif font-bold text-gray-900 mb-6">Send us a Message</h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Name *</label>
+                  <input type="text" id="name" name="name" required
+                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                </div>
+                <div>
+                  <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email *</label>
+                  <input type="email" id="email" name="email" required
+                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                  <input type="tel" id="phone" name="phone"
+                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                </div>
+                <div>
+                  <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                  <select id="subject" name="subject"
+                    class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                    <option value="">Select a subject</option>
+                    <option value="general">General Inquiry</option>
+                    <option value="custom-order">Custom Order</option>
+                    <option value="wedding">Wedding Cake</option>
+                    <option value="catering">Catering</option>
+                    <option value="feedback">Feedback</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message *</label>
+                <textarea id="message" name="message" rows="6" required
+                  class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+                  placeholder="Tell us about your inquiry..."></textarea>
+              </div>
+              <!--button-->
+              <button onclick="add_details()"
+                class="w-full text-white bg-orange-400 hover:bg-orange-600  py-3 px-6 rounded-lg font-semibold  duration-300 flex items-center justify-center space-x-2">
+                Send Message
+              </button>
+          </div>
+
+          <div class="space-y-8">
+
+            <!-- Contact Info -->
+            <div class="bg-white p-8 rounded-lg shadow-md">
+              <h2 class="text-2xl font-serif font-bold text-gray-900 mb-6">Contact Information</h2>
+              <div class="space-y-4">
+                <div>
+                  <h3 class="font-semibold text-gray-900">Address</h3>
+                  <p class="text-gray-600">123 Baker Street<br>Artisan District, CA 90210</p>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-gray-900">Phone</h3>
+                  <p class="text-gray-600">(555) 123-4567</p>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div>
+                    <h3 class="font-semibold text-gray-900">Email</h3>
+                    <p class="text-gray-600">hello@artisanbakery.com</p>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div>
+                    <h3 class="font-semibold text-gray-900">Hours</h3>
+                    <div class="text-gray-600 space-y-1">
+                      <p>Monday - Friday: 6:00 AM - 8:00 PM</p>
+                      <p>Saturday: 7:00 AM - 9:00 PM</p>
+                      <p>Sunday: 8:00 AM - 6:00 PM</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow-md">
+              <h2 class="text-2xl font-serif font-bold text-gray-900 mb-6">Find Us</h2>
+              <div class="bg-gray-200 h-64 rounded-lg flex items-center justify-center">
+                <div class="text-center text-gray-500">
+                  <p>Interactive Map</p>
+                  <p class="text-sm">(Google Maps integration would go here)</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+   <footer class="bg-gray-900 text-gray-200 px-6 py-10 text-sm font-serif">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+    
+    <div>
+      <h2 class="text-white font-bold text-lg mb-4 text-xl hover:text-orange-500"><a href ="home.html">𓐐𓎩  Artisan Bakery</a></h2>
+      <p class="mb-5 font-semibol">
+        Crafting delicious, artisan-quality<br>baked goods with love and tradition<br> since 2010.
+      </p>
+      <div class="flex space-x-4 font-semibol">
+        <a href="#" class="hover:text-white">Facebook</a>
+        <a href="#" class="hover:text-white">Instagram</a>
+        <a href="#" class="hover:text-white">Twitter</a>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="text-white font-semibold mb-4 text-xl">Quick Links</h3>
+      <ul class="space-y-1">
+        <li><a href="home.html" class="hover:text-orange-500">Home</a></li>
+        <li><a href="shop.html" class="hover:text-orange-500">Shop</a></li>
+        <li><a href="menu.html" class="hover:text-orange-500">Menu</a></li>
+        <li><a href="about.html" class="hover:text-orange-500">About Us</a></li>
+        <li><a href="blog.html" class="hover:text-orange-500">Blog</a></li>
+        <li><a href="contact.html" class="hover:text-orange-500">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="text-white font-semibold mb-4 text-xl">Contact Info</h3>
+      <ul class="space-y-1">
+        <li class="hover:text-orange-500">📍 123 Baker Street, Artisan<br>   District, CA 90210</li>
+        <li class="hover:text-orange-500">📞 (555) 123-4567</li>
+        <li class="hover:text-orange-500">🖂 hello@artisanbakery.com</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-white font-semibold mb-4 text-xl">Store Hours</h3>
+      <ul class="space-y-1">
+        <li>⏲ Mon - Fri: 6:00 AM - 8:00 PM</li>
+        <li>   Sat: 7:00 AM - 9:00 PM</li>
+        <li>   Sun: 8:00 AM - 6:00 PM</li>
+      </ul>
+    </div>
+
+  </div>
+  <div class="mt-10 border-t border-gray-700 pt-4 text-center text-gray-400">
+    © 2025 Artisan Bakery. All rights reserved.
+  </div>
+</footer>
+
+  <script>
+    const BASE_URL = 'http://localhost:8000/con';
+
+   async function add_details() {
+       console.log(document.getElementById('name'))
+       console.log( document.getElementById('email'))
+      //  consoel.log
+    const formData = {
+      name: document.getElementById('name').value,
+      email: document.getElementById('email').value,
+      phone: document.getElementById('phone').value,
+      subject: document.getElementById('subject').value, 
+      message: document.getElementById('message').value
+    };
+    console.log(formData)
+      try {
+        const response = await fetch(`${BASE_URL}/contact/`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(formData)
+        });
+        console.log(response)
+        if (!response.ok) throw new Error("Failed to add contact");
+ 
+        alert("Contact added successfully!");
+        // document.getElementById('add-name').value = '';
+        // document.getElementById('add-email').value = '';
+        // document.getElementById('add-subject').value = '';
+        // document.getElementById('add-phone').value = '';
+        // document.getElementById('add-message').value = '';
+
+        // add_details();
+       
+      } catch (error) {
+        alert("Error adding contact : " + error.message);
+      }
+    
+    }
+
+</script>
+
+    </body>
+</html>
